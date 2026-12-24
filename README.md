@@ -14,7 +14,3 @@ Programador autodidacta en Valencia, Venezuela. Hago bots y automatizaciones que
 | Repo | Qué es | Stack |
 |---|---|---|
 | [orion-agentes](https://github.com/antonioladera06-alt/orion-agentes) | Agentes que buscan trabajo freelance y avisan por Telegram | Python, Telegram, Gemini |
-
-### Contacto
-
-Correo: antonioladera06@gmail.com
